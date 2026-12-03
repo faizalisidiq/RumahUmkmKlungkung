@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rumah UMKM Desa Klungkung - Produk Lokal Unggulan</title>
+    <meta
+      name="description"
+      content="Portal resmi Rumah UMKM Desa Klungkung. Temukan beragam produk lokal unggulan mulai dari kopi, hasil bumi, kuliner tradisional, hingga kerajinan tangan masyarakat lokal."
+    />
+    <meta
+      name="keywords"
+      content="umkm desa klungkung, rumah umkm klungkung, produk lokal desa klungkung, kopi klungkung, oleh-oleh khas desa klungkung"
+    />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph (Tampilan saat link dibagikan di WhatsApp/Sosmed) -->
+    <meta
+      property="og:title"
+      content="Rumah UMKM Desa Klungkung - Jelajahi Potensi, Dukung Produk Lokal"
+    />
+    <meta
+      property="og:description"
+      content="Temukan beragam produk unggulan UMKM Desa Klungkung, hasil kreativitas dan potensi masyarakat lokal. Pesan langsung ke penjual via WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=80"
+    />
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Rumah UMKM Desa Klungkung",
+        "description": "Pusat katalog dan pemasaran produk unggulan UMKM Desa Klungkung.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Desa Klungkung",
+          "addressRegion": "Jawa Timur",
+          "addressCountry": "ID"
+        }
+      }
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Lora (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ["Lora", "serif"],
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            colors: {
+              forest: {
+                50: "#eef5f0",
+                100: "#d5e6db",
+                600: "#2d6a4f",
+                700: "#23533d",
+                800: "#1b4332",
+                900: "#133023",
+              },
+              cream: {
+                50: "#fbf9f5",
+                100: "#f6f3ec",
+                200: "#eae3d2",
+                300: "#dcd2bc",
+              },
+              earth: {
+                500: "#8c6d46",
+                600: "#735836",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Menyembunyikan scrollbar pada slider produk namun tetap bisa di-swipe */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans text-slate-700 bg-cream-100 antialiased selection:bg-forest-800 selection:text-white"
+  >
+    <!-- ================= NAVBAR ================= -->
+    <header
+      class="sticky top-0 z-50 bg-cream-100/95 backdrop-blur border-b border-cream-300/80"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo / Nama UMKM Desa -->
+          <a href="#home" class="flex items-center gap-3.5">
+            <div
+              class="w-11 h-11 rounded-full bg-forest-800 flex items-center justify-center text-cream-100 shadow-sm border-2 border-forest-600/30 shrink-0"
+            >
+              <i class="fa-solid fa-leaf text-lg"></i>
+            </div>
+            <div>
+              <span
+                class="block font-sans font-extrabold text-forest-800 text-base sm:text-lg tracking-tight leading-tight"
+                >RUMAH UMKM</span
+              >
+              <span
+                class="block text-xs font-semibold text-slate-500 tracking-widest uppercase mt-0.5"
+                >DESA KLUNGKUNG</span
+              >
+            </div>
+          </a>
+
+          <!-- Menu Desktop -->
+          <nav
+            class="hidden md:flex items-center space-x-7 text-sm font-semibold text-forest-800"
+          >
+            <a href="#home" class="hover:text-earth-500 transition">Beranda</a>
+            <a href="#produk" class="hover:text-earth-500 transition">Produk</a>
+            <a href="#tentang" class="hover:text-earth-500 transition"
+              >Tentang</a
+            >
+            <a href="#faq" class="hover:text-earth-500 transition">FAQ</a>
+            <a href="#galeri" class="hover:text-earth-500 transition">Galeri</a>
+            <a href="#kontak" class="hover:text-earth-500 transition">Kontak</a>
+            <a
+              href="#produk"
+              class="bg-forest-800 hover:bg-forest-900 text-white py-2.5 px-4 rounded-xl transition shadow-sm flex items-center gap-2"
+            >
+              <i class="fa-solid fa-bag-shopping text-cream-200"></i> Belanja
+              Sekarang
+            </a>
+          </nav>
+
+          <!-- Tombol Menu Mobile -->
+          <button
+            id="menu-btn"
+            class="md:hidden text-forest-800 focus:outline-none p-2 rounded-lg hover:bg-cream-200/60"
+            aria-label="Buka Menu"
+          >
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu Dropdown Mobile -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-cream-50 border-b border-cream-300 px-4 pt-2 pb-5 space-y-2 text-sm font-semibold"
+      >
+        <a
+          href="#home"
+          class="block py-2.5 px-3 rounded-lg text-forest-800 hover:bg-cream-200/60"
+          >Beranda</a
+        >
+        <a
+          href="#produk"
+          class="block py-2.5 px-3 rounded-lg text-forest-800 hover:bg-cream-200/60"
+          >Produk UMKM</a
+        >
+        <a
+          href="#tentang"
+          class="block py-2.5 px-3 rounded-lg text-forest-800 hover:bg-cream-200/60"
+          >Tentang Kami</a
+        >
+        <a
+          href="#faq"
+          class="block py-2.5 px-3 rounded-lg text-forest-800 hover:bg-cream-200/60"
+          >Cara Pemesanan (FAQ)</a
+        >
+        <a
+          href="#galeri"
+          class="block py-2.5 px-3 rounded-lg text-forest-800 hover:bg-cream-200/60"
+          >Galeri UMKM</a
+        >
+        <a
+          href="#kontak"
+          class="block py-2.5 px-3 rounded-lg text-forest-800 hover:bg-cream-200/60"
+          >Kontak Sekretariat</a
+        >
+        <div class="pt-2">
+          <a
+            href="#produk"
+            class="block text-center bg-forest-800 text-white py-3 rounded-xl shadow-sm"
+          >
+            <i class="fa-solid fa-bag-shopping mr-1.5"></i> Lihat Katalog Produk
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= 1. HERO SECTION (SESUAI REFERENSI DESAIN) ================= -->
+    <section id="home" class="pt-6 pb-12 sm:py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Grid Utama Hero (2 Kolom Proporsional di Mobile & Desktop) -->
+        <div class="grid grid-cols-12 gap-4 sm:gap-8 lg:gap-12 items-center">
+          <!-- Kolom Kiri: Teks & Tombol -->
+          <div class="col-span-7 lg:col-span-7 space-y-3 sm:space-y-5">
+            <div
+              class="text-earth-500 font-bold text-xs sm:text-sm tracking-wider uppercase leading-snug"
+            >
+              PRODUK LOKAL<br class="sm:hidden" />
+              DESA KLUNGKUNG
+            </div>
+
+            <h1
+              class="font-sans text-2xl sm:text-4xl lg:text-5xl font-extrabold text-forest-800 leading-[1.18] tracking-tight"
+            >
+              Potensi Lokal, Cerita dari Klungkung
+            </h1>
+
+            <p
+              class="text-slate-600 text-xs sm:text-base lg:text-lg leading-relaxed max-w-xl"
+            >
+              Temukan berbagai produk hasil usaha masyarakat Desa Klungkung.
+              Dari perkebunan kopi hingga olahan pangan lokal, setiap usaha
+              memiliki cerita dan potensi untuk berkembang.
+            </p>
+
+            <div class="pt-1 sm:pt-3">
+              <a
+                href="#produk"
+                class="inline-flex items-center justify-center gap-2.5 bg-forest-800 hover:bg-forest-900 text-white text-xs sm:text-base font-bold px-5 sm:px-7 py-3 sm:py-3.5 rounded-xl transition shadow-md shadow-forest-900/10 w-full sm:w-auto"
+              >
+                <span>Jelajahi Produk</span>
+                <i class="fa-solid fa-arrow-right text-xs sm:text-sm"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Foto Vertikal Membulat -->
+          <div class="col-span-5 lg:col-span-5">
+            <div
+              class="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-cream-300 aspect-[3/5] sm:aspect-[4/5] bg-cream-200"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80"
+                alt="Potensi Kopi dan Hasil Bumi Desa Klungkung"
+                class="w-full h-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-forest-900/30 via-transparent to-transparent"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner Box Bawah Hero -->
+        <div
+          class="mt-7 sm:mt-12 bg-cream-200/90 border border-cream-300 rounded-2xl p-5 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        >
+          <div>
+            <h2 class="font-bold text-forest-800 text-base sm:text-xl">
+              Mengenal Produk Unggulan Desa
+            </h2>
+            <p class="text-slate-600 text-xs sm:text-sm mt-1">
+              Dari potensi lokal menjadi produk yang lebih dikenal luas. Belanja
+              langsung dari tangan pertama tanpa perantara.
+            </p>
+          </div>
+          <div
+            class="flex items-center gap-4 shrink-0 text-xs sm:text-sm font-bold text-forest-800"
+          >
+            <div
+              class="flex items-center gap-2 bg-cream-50 px-3.5 py-2 rounded-xl border border-cream-300"
+            >
+              <i class="fa-solid fa-store text-earth-500"></i>
+              <span>100% UMKM Lokal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. KATALOG PRODUK UMKM (SLIDER / BISA DIGESER & BEDA NOMOR WA) ================= -->
+    <section
+      id="produk"
+      class="py-14 sm:py-20 bg-cream-50 border-y border-cream-300/80"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header Section + Tombol Geser Kiri/Kanan -->
+        <div
+          class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4"
+        >
+          <div>
+            <span
+              class="text-earth-500 font-bold text-xs uppercase tracking-widest"
+              >Katalog Produk UMKM Klungkung</span
+            >
+            <h2
+              class="font-serif text-2xl sm:text-3xl font-bold text-forest-800 mt-1"
+            >
+              Produk Pilihan Masyarakat
+            </h2>
+            <p class="text-slate-600 text-xs sm:text-sm mt-1.5">
+              Geser kartu ke samping untuk melihat produk lainnya. Klik tombol
+              pesan untuk terhubung langsung ke WhatsApp masing-masing penjual.
+            </p>
+          </div>
+
+          <!-- Navigasi Slider -->
+          <div
+            class="flex items-center justify-between sm:justify-end gap-2 shrink-0"
+          >
+            <span class="text-xs text-slate-500 sm:hidden"
+              ><i class="fa-solid fa-hand-pointer mr-1"></i>Geser ke samping
+              &rarr;</span
+            >
+            <div class="flex items-center gap-2">
+              <button
+                id="slide-prev"
+                aria-label="Geser Kiri"
+                class="w-10 h-10 rounded-full bg-white border border-cream-300 text-forest-800 hover:bg-forest-800 hover:text-white transition flex items-center justify-center shadow-sm"
+              >
+                <i class="fa-solid fa-chevron-left text-sm"></i>
+              </button>
+              <button
+                id="slide-next"
+                aria-label="Geser Kanan"
+                class="w-10 h-10 rounded-full bg-forest-800 text-white hover:bg-forest-900 transition flex items-center justify-center shadow-sm"
+              >
+                <i class="fa-solid fa-chevron-right text-sm"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Container Slider Produk (Horizontal Scroll + Snap) -->
+        <div
+          id="product-slider"
+          class="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar pb-4 pt-1"
+        >
+          <!-- ==================== PRODUK 1 (UMKM 1) ==================== -->
+          <div
+            class="snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-2xl border border-cream-300 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden"
+          >
+            <div class="relative aspect-[4/3] bg-cream-200 overflow-hidden">
+              <img
+                src="./src/img/Picture1.jpg"
+                alt="Bringin Onjen Coffe"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-3 left-3 bg-forest-800/90 backdrop-blur text-white text-[11px] font-bold px-3 py-1 rounded-full"
+              >
+                Hasil Perkebunan
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div
+                  class="text-xs font-semibold text-earth-500 flex items-center gap-1.5 mb-1"
+                >
+                  <i class="fa-solid fa-store"></i> UMKM Bapak Bukhori
+                </div>
+                <h3 class="font-bold text-forest-800 text-lg leading-snug">
+                  Bringin Onjen Coffe
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                  Produk olahan kopi lokal.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-cream-200">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs text-slate-500">Harga Produk</span>
+                  <span class="font-extrabold text-forest-800 text-base"
+                    >Rp 60.000</span
+                  >
+                </div>
+                <!-- Nomor WA Penjual 1: 6281234567001 -->
+                <a
+                  href="https://wa.me/6281234567001?text=Halo%20Pak%20Budi%20(UMKM%20Kopi%20Tani%20Makmur),%20saya%20tertarik%20memesan%20*Kopi%20Bubuk%20Robusta%20Asli%20Klungkung*."
+                  target="_blank"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i> Hubungi
+                  Penjual (Pak Budi)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== PRODUK 2 (UMKM 2) ==================== -->
+          <div
+            class="snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-2xl border border-cream-300 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden"
+          >
+            <div class="relative aspect-[4/3] bg-cream-200 overflow-hidden">
+              <img
+                src="./src/img/Picture2.jpg"
+                alt="Kopi Ratu Klungkung"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-3 left-3 bg-earth-500/90 backdrop-blur text-white text-[11px] font-bold px-3 py-1 rounded-full"
+              >
+                Herbal & Alami
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div
+                  class="text-xs font-semibold text-earth-500 flex items-center gap-1.5 mb-1"
+                >
+                  <i class="fa-solid fa-store"></i> UMKM milik Bapak Fadil
+                  Haryanto.
+                </div>
+                <h3 class="font-bold text-forest-800 text-lg leading-snug">
+                  Kopi Ratu Klungkung
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                  Kopi Robusta dan Arabika Argopuro.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-cream-200">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs text-slate-500">Harga Produk</span>
+                  <span class="font-extrabold text-forest-800 text-base"
+                    >Rp 60.000</span
+                  >
+                </div>
+                <!-- Nomor WA Penjual 2: 6281234567002 -->
+                <a
+                  href="https://wa.me/6281234567002?text=Halo%20Mas%20Hendra%20(UMKM%20Madu%20Lestari),%20saya%20ingin%20memesan%20*Madu%20Hutan%20Liar%20Murni%20350ml*."
+                  target="_blank"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i> Hubungi
+                  Penjual (Mas Hendra)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== PRODUK 3 (UMKM 3) ==================== -->
+          <div
+            class="snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-2xl border border-cream-300 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden"
+          >
+            <div class="relative aspect-[4/3] bg-cream-200 overflow-hidden">
+              <img
+                src="./src/img/Picture5.jpg"
+                alt="Tape Bintang Madu"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-3 left-3 bg-amber-600/90 backdrop-blur text-white text-[11px] font-bold px-3 py-1 rounded-full"
+              >
+                Kuliner & Camilan
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div
+                  class="text-xs font-semibold text-earth-500 flex items-center gap-1.5 mb-1"
+                >
+                  <i class="fa-solid fa-store"></i> UMKM milik Bapak Holif.
+                </div>
+                <h3 class="font-bold text-forest-800 text-lg leading-snug">
+                  Tape Bintang Madu
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                  Produk olahan pangan lokal
+                </p>
+              </div>
+              <div class="pt-3 border-t border-cream-200">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs text-slate-500">Harga Produk</span>
+                  <span class="font-extrabold text-forest-800 text-base"
+                    >Rp 17.000</span
+                  >
+                </div>
+                <!-- Nomor WA Penjual 3: 6281234567003 -->
+                <a
+                  href="https://wa.me/6281234567003?text=Halo%20Ibu%20Siti%20(Dapur%20Berkah),%20saya%20ingin%20memesan%20*Keripik%20Pisang%20%26%20Singkong%20Rempah*."
+                  target="_blank"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i> Hubungi
+                  Penjual (Ibu Siti)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== PRODUK 4 (UMKM 4) ==================== -->
+          <div
+            class="snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-2xl border border-cream-300 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden"
+          >
+            <div class="relative aspect-[4/3] bg-cream-200 overflow-hidden">
+              <img
+                src="./src/img/p.jpeg"
+                alt="Teh Rimpang"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-3 left-3 bg-forest-800/90 backdrop-blur text-white text-[11px] font-bold px-3 py-1 rounded-full"
+              >
+                Kriya & Kerajinan
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div
+                  class="text-xs font-semibold text-earth-500 flex items-center gap-1.5 mb-1"
+                >
+                  <i class="fa-solid fa-store"></i> UMKM KWT Marlena
+                </div>
+                <h3 class="font-bold text-forest-800 text-lg leading-snug">
+                  Teh Rimpang
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                  Produk minuman berbahan rimpang
+                </p>
+              </div>
+              <div class="pt-3 border-t border-cream-200">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs text-slate-500">Harga Mulai</span>
+                  <span class="font-extrabold text-forest-800 text-base"
+                    >Rp 25.000</span
+                  >
+                </div>
+                <!-- Nomor WA Penjual 4: 6281234567004 -->
+                <a
+                  href="https://wa.me/6281234567004?text=Halo%20Pak%20Slamet%20(Galeri%20Kriya%20Bambu),%20saya%20ingin%20memesan%20*Kerajinan%20Anyaman%20Bambu*."
+                  target="_blank"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i> Hubungi
+                  Penjual (Pak Slamet)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== PRODUK 5 (UMKM 5) ==================== -->
+          <div
+            class="snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-2xl border border-cream-300 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden"
+          >
+            <div class="relative aspect-[4/3] bg-cream-200 overflow-hidden">
+              <img
+                src="./src/img/Picture4.jpg"
+                alt="Minuman Buah Sirsak"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-3 left-3 bg-earth-500/90 backdrop-blur text-white text-[11px] font-bold px-3 py-1 rounded-full"
+              >
+                Hasil Bumi
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div
+                  class="text-xs font-semibold text-earth-500 flex items-center gap-1.5 mb-1"
+                >
+                  <i class="fa-solid fa-store"></i> UMKM KWT Marlena
+                </div>
+                <h3 class="font-bold text-forest-800 text-lg leading-snug">
+                  Minuman Buah Sirsak
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                  Produk minuman olahan buah dari kelompok wanita tani (KWT)
+                  Marlena Klungkung
+                </p>
+              </div>
+              <div class="pt-3 border-t border-cream-200">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs text-slate-500">Harga Produk</span>
+                  <span class="font-extrabold text-forest-800 text-base"
+                    >Rp 5.000</span
+                  >
+                </div>
+                <!-- Nomor WA Penjual 5: 6281234567005 -->
+                <a
+                  href="https://wa.me/6281234567005?text=Halo%20Bu%20Rini%20(KWT%20Desa%20Klungkung),%20saya%20ingin%20memesan%20*Gula%20Semut%20Aren%20%2F%20Jahe%20Merah*."
+                  target="_blank"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i> Hubungi
+                  Penjual (Bu Rini)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== PRODUK 6 (UMKM 6) ==================== -->
+          <div
+            class="snap-start shrink-0 w-[280px] sm:w-[320px] bg-white rounded-2xl border border-cream-300 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden"
+          >
+            <div class="relative aspect-[4/3] bg-cream-200 overflow-hidden">
+              <img
+                src="./src/img/Picture3.jpg"
+                alt="Sambal Tuna dan Cumi"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+              <span
+                class="absolute top-3 left-3 bg-earth-500/90 backdrop-blur text-white text-[11px] font-bold px-3 py-1 rounded-full"
+              >
+                Hasil Bumi
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div>
+                <div
+                  class="text-xs font-semibold text-earth-500 flex items-center gap-1.5 mb-1"
+                >
+                  <i class="fa-solid fa-store"></i> UMKM Ibu Ulfia
+                </div>
+                <h3 class="font-bold text-forest-800 text-lg leading-snug">
+                  Sambal Tuna dan Cumi
+                </h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                  Olahan pangan berbahan ikan tuna dan cumi
+                </p>
+              </div>
+              <div class="pt-3 border-t border-cream-200">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs text-slate-500">Harga Produk</span>
+                  <span class="font-extrabold text-forest-800 text-base"
+                    >Rp 150.000</span
+                  >
+                </div>
+                <!-- Nomor WA Penjual 5: 6281234567005 -->
+                <a
+                  href="https://wa.me/6281234567005?text=Halo%20Bu%20Rini%20(KWT%20Desa%20Klungkung),%20saya%20ingin%20memesan%20*Gula%20Semut%20Aren%20%2F%20Jahe%20Merah*."
+                  target="_blank"
+                  class="w-full bg-green-600 hover:bg-green-700 text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition flex items-center justify-center gap-2 shadow-sm"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i> Hubungi
+                  Penjual (Bu Rini)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. TENTANG RUMAH UMKM & KEUNGGULAN ================= -->
+    <section id="tentang" class="py-16 sm:py-20 bg-cream-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <!-- Kolom Kiri: Penjelasan Rumah UMKM -->
+          <div class="lg:col-span-6 space-y-4">
+            <span
+              class="block text-earth-500 font-bold text-xs uppercase tracking-widest"
+              >Tentang Inisiatif Desa</span
+            >
+            <h2
+              class="font-serif text-2xl sm:text-3xl font-bold text-forest-800"
+            >
+              Memberdayakan Ekonomi Warga Melalui Digitalisasi UMKM
+            </h2>
+            <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+              <strong>Rumah UMKM Desa Klungkung</strong> hadir sebagai wadah
+              kolaborasi dan etalase digital bagi para petani, pengrajin, serta
+              pelaku usaha rumahan di lingkungan Desa Klungkung.
+            </p>
+            <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+              Dengan menghubungkan pembeli secara langsung ke nomor WhatsApp
+              masing-masing pemilik usaha, seluruh keuntungan penjualan diterima
+              utuh oleh warga desa tanpa potongan komisi pihak ketiga.
+            </p>
+          </div>
+
+          <!-- Kolom Kanan: Kartu Sektor Unggulan -->
+          <div class="lg:col-span-6">
+            <div
+              class="rounded-2xl overflow-hidden border border-cream-300 shadow-sm bg-white"
+            >
+              <div class="bg-forest-800 px-6 py-4 flex items-center gap-3.5">
+                <i class="fa-solid fa-seedling text-cream-200 text-xl"></i>
+                <h3
+                  class="text-white font-bold text-sm tracking-wider uppercase"
+                >
+                  Potensi Utama Desa Klungkung
+                </h3>
+              </div>
+
+              <div class="p-6 space-y-5">
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-forest-50 text-forest-800 flex items-center justify-center shrink-0 mt-0.5"
+                  >
+                    <i class="fa-solid fa-mug-hot text-lg"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-forest-800 text-sm sm:text-base">
+                      Hasil Perkebunan & Pertanian
+                    </h4>
+                    <p
+                      class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed"
+                    >
+                      Komoditas kopi lereng pegunungan, cengkeh, madu alami,
+                      serta rempah-rempah segar yang dibudidayakan secara alami
+                      oleh petani lokal.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div
+                    class="w-10 h-10 rounded-xl bg-forest-50 text-forest-800 flex items-center justify-center shrink-0 mt-0.5"
+                  >
+                    <i class="fa-solid fa-cookie-bite text-lg"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-forest-800 text-sm sm:text-base">
+                      Olahan Pangan & Kriya Desa
+                    </h4>
+                    <p
+                      class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed"
+                    >
+                      Aneka camilan tradisional tanpa pengawet, olahan gula
+                      aren, hingga kerajinan anyaman tangan yang memiliki nilai
+                      jual tinggi.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Pilar Keunggulan Produk Desa -->
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="p-6 rounded-2xl bg-cream-50 border border-cream-300">
+            <div
+              class="w-10 h-10 rounded-xl bg-forest-800 text-cream-100 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-leaf text-lg"></i>
+            </div>
+            <h3 class="font-bold text-forest-800 mb-1.5">Bahan Baku Alami</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Menggunakan hasil bumi segar yang dipanen langsung dari kebun dan
+              lahan pertanian Desa Klungkung.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-cream-50 border border-cream-300">
+            <div
+              class="w-10 h-10 rounded-xl bg-forest-800 text-cream-100 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-hand-holding-heart text-lg"></i>
+            </div>
+            <h3 class="font-bold text-forest-800 mb-1.5">
+              Langsung dari Pengrajin
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Transaksi jujur dan transparan langsung ke nomor WhatsApp pemilik
+              UMKM dengan harga tangan pertama.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-cream-50 border border-cream-300">
+            <div
+              class="w-10 h-10 rounded-xl bg-forest-800 text-cream-100 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-award text-lg"></i>
+            </div>
+            <h3 class="font-bold text-forest-800 mb-1.5">Kualitas Terjaga</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Setiap produk melewati pendampingan mutu dan pengemasan yang rapi
+              agar aman dikirim ke luar kota.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-cream-50 border border-cream-300">
+            <div
+              class="w-10 h-10 rounded-xl bg-forest-800 text-cream-100 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-users text-lg"></i>
+            </div>
+            <h3 class="font-bold text-forest-800 mb-1.5">
+              Dampak Sosial Nyata
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Setiap pembelian Anda turut menggerakkan roda perekonomian
+              keluarga petani dan pelaku usaha di desa.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. PANDUAN PEMESANAN & FAQ ================= -->
+    <section
+      id="faq"
+      class="py-16 sm:py-20 bg-cream-50 border-y border-cream-300/80"
+    >
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span
+            class="text-earth-500 font-bold text-xs uppercase tracking-widest"
+            >Informasi Pembeli</span
+          >
+          <h2
+            class="font-serif text-2xl sm:text-3xl font-bold text-forest-800 mt-1"
+          >
+            Tanya Jawab & Cara Pemesanan
+          </h2>
+          <p class="text-slate-600 mt-2 text-xs sm:text-sm">
+            Panduan mudah berbelanja produk lokal dari Rumah UMKM Desa
+            Klungkung.
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <!-- FAQ 1 -->
+          <div
+            class="border border-cream-300 rounded-2xl overflow-hidden bg-white"
+          >
+            <button
+              class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-forest-800 text-sm sm:text-base focus:outline-none"
+            >
+              <span
+                >Bagaimana cara memesan produk di Rumah UMKM Desa
+                Klungkung?</span
+              >
+              <i
+                class="fa-solid fa-chevron-down text-earth-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div
+              class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-cream-200 pt-3"
+            >
+              <p>
+                Pilih produk yang Anda inginkan pada bagian katalog produk, lalu
+                klik tombol <strong>"Hubungi Penjual"</strong>. Anda akan
+                otomatis diarahkan ke chat WhatsApp pemilik UMKM terkait untuk
+                menanyakan stok, ongkos kirim, dan melakukan pembayaran.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div
+            class="border border-cream-300 rounded-2xl overflow-hidden bg-white"
+          >
+            <button
+              class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-forest-800 text-sm sm:text-base focus:outline-none"
+            >
+              <span>Apakah melayani pengiriman ke luar kota?</span>
+              <i
+                class="fa-solid fa-chevron-down text-earth-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div
+              class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-cream-200 pt-3"
+            >
+              <p>
+                Ya, sebagian besar produk tahan lama seperti kopi bubuk,
+                keripik, madu, gula aren, dan kerajinan tangan dapat dikirim ke
+                seluruh Indonesia menggunakan ekspedisi reguler (JNE, J&T, Pos,
+                atau Cargo) maupun kurir lokal untuk area sekitar.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div
+            class="border border-cream-300 rounded-2xl overflow-hidden bg-white"
+          >
+            <button
+              class="faq-btn w-full px-6 py-4 text-left flex justify-between items-center font-bold text-forest-800 text-sm sm:text-base focus:outline-none"
+            >
+              <span
+                >Bagaimana jika saya ingin membeli dalam jumlah banyak
+                (grosir/reseller) atau mendaftarkan UMKM saya?</span
+              >
+              <i
+                class="fa-solid fa-chevron-down text-earth-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div
+              class="faq-content hidden px-6 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-cream-200 pt-3"
+            >
+              <p>
+                Untuk pembelian partai besar, paket suvenir kegiatan, atau bagi
+                warga Desa Klungkung yang ingin mendaftarkan produk usahanya ke
+                dalam website ini, silakan hubungi pengurus Rumah UMKM melalui
+                kontak sekretariat di bagian bawah halaman.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. GALERI KEGIATAN UMKM ================= -->
+    <section
+      id="galeri"
+      class="py-16 sm:py-20 bg-cream-100 border-b border-cream-300/80"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span
+            class="text-earth-500 font-bold text-xs uppercase tracking-widest"
+            >Dokumentasi Desa</span
+          >
+          <h2
+            class="font-serif text-2xl sm:text-3xl font-bold text-forest-800 mt-1"
+          >
+            Galeri Produksi & Kegiatan UMKM
+          </h2>
+          <p class="text-slate-600 mt-2 text-xs sm:text-sm">
+            Potret aktivitas pengolahan hasil bumi, pengemasan produk, dan bazar
+            UMKM warga Desa Klungkung.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5">
+          <!-- Foto 1 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-sm border border-cream-300 aspect-[4/3] bg-cream-200"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80"
+              alt="Proses Sangrai Kopi"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-forest-900/90 via-forest-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"
+            >
+              <div>
+                <span
+                  class="text-[10px] font-semibold text-cream-200 uppercase tracking-wider"
+                  >Produksi</span
+                >
+                <h3
+                  class="text-white font-bold text-xs sm:text-sm leading-snug"
+                >
+                  Pengolahan Kopi Lokal
+                </h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 2 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-sm border border-cream-300 aspect-[4/3] bg-cream-200"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80"
+              alt="Bazar Produk Desa"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-forest-900/90 via-forest-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"
+            >
+              <div>
+                <span
+                  class="text-[10px] font-semibold text-cream-200 uppercase tracking-wider"
+                  >Pemasaran</span
+                >
+                <h3
+                  class="text-white font-bold text-xs sm:text-sm leading-snug"
+                >
+                  Gelar Produk Hasil Tani
+                </h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 3 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-sm border border-cream-300 aspect-[4/3] bg-cream-200"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80"
+              alt="Pelatihan Kemasan UMKM"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-forest-900/90 via-forest-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"
+            >
+              <div>
+                <span
+                  class="text-[10px] font-semibold text-cream-200 uppercase tracking-wider"
+                  >Pemberdayaan</span
+                >
+                <h3
+                  class="text-white font-bold text-xs sm:text-sm leading-snug"
+                >
+                  Pendampingan Branding & Kemasan
+                </h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foto 4 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl shadow-sm border border-cream-300 aspect-[4/3] bg-cream-200"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=600&q=80"
+              alt="Panen Hasil Bumi"
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-forest-900/90 via-forest-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"
+            >
+              <div>
+                <span
+                  class="text-[10px] font-semibold text-cream-200 uppercase tracking-wider"
+                  >Pertanian</span
+                >
+                <h3
+                  class="text-white font-bold text-xs sm:text-sm leading-snug"
+                >
+                  Panen Komoditas Unggulan
+                </h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. KONTAK SEKRETARIAT & LOKASI DESA ================= -->
+    <section id="kontak" class="py-14 sm:py-20 bg-cream-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start"
+        >
+          <!-- Kolom Kiri: Info Sekretariat -->
+          <div class="lg:col-span-5 space-y-4">
+            <div>
+              <span
+                class="text-earth-500 font-bold text-xs uppercase tracking-widest"
+                >Hubungi Kami</span
+              >
+              <h2
+                class="font-serif text-2xl sm:text-3xl font-bold text-forest-800 mt-1"
+              >
+                Sekretariat Rumah UMKM
+              </h2>
+              <p class="text-slate-600 mt-2 text-xs sm:text-sm leading-relaxed">
+                Kunjungi pusat informasi Rumah UMKM Desa Klungkung untuk kerja
+                sama, kunjungan studi, maupun pendaftaran mitra UMKM baru.
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-1 text-xs sm:text-sm">
+              <!-- Alamat -->
+              <div
+                class="flex items-start gap-3.5 p-4 rounded-xl bg-white border border-cream-300"
+              >
+                <div
+                  class="w-8 h-8 rounded-lg bg-forest-50 text-forest-800 flex items-center justify-center shrink-0 mt-0.5"
+                >
+                  <i class="fa-solid fa-location-dot text-base"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-forest-800">
+                    Lokasi Balai / Rumah UMKM
+                  </h4>
+                  <p class="text-slate-600 mt-0.5 leading-relaxed">
+                    Desa Klungkung, Provinsi Jawa Timur, Indonesia
+                  </p>
+                </div>
+              </div>
+
+              <!-- WhatsApp Admin Desa -->
+              <div
+                class="flex items-start gap-3.5 p-4 rounded-xl bg-white border border-cream-300"
+              >
+                <div
+                  class="w-8 h-8 rounded-lg bg-forest-50 text-forest-800 flex items-center justify-center shrink-0 mt-0.5"
+                >
+                  <i class="fa-brands fa-whatsapp text-base"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-forest-800">
+                    Admin Koordinator UMKM
+                  </h4>
+                  <p class="text-slate-600 mt-0.5">
+                    +62 812-3456-7000 (Sekretariat)
+                  </p>
+                </div>
+              </div>
+
+              <!-- Jam Layanan -->
+              <div
+                class="flex items-start gap-3.5 p-4 rounded-xl bg-white border border-cream-300"
+              >
+                <div
+                  class="w-8 h-8 rounded-lg bg-forest-50 text-forest-800 flex items-center justify-center shrink-0 mt-0.5"
+                >
+                  <i class="fa-solid fa-clock text-base"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-forest-800">
+                    Jam Operasional Gerai
+                  </h4>
+                  <p class="text-slate-600 mt-0.5">
+                    Senin – Minggu: 08.00 – 17.00 WIB
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Google Maps -->
+          <div class="lg:col-span-7">
+            <div
+              class="w-full rounded-2xl overflow-hidden shadow-sm border border-cream-300 h-64 sm:h-80 lg:h-[380px] bg-cream-200 [&>iframe]:w-full [&>iframe]:h-full"
+            >
+              <iframe
+                title="Peta Lokasi Desa Klungkung"
+                src="https://www.google.com/maps?q=Desa+Klungkung&output=embed"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer
+      class="bg-forest-900 text-cream-200/80 py-8 border-t border-forest-800 text-xs sm:text-sm"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left"
+      >
+        <div class="flex items-center gap-2.5">
+          <div
+            class="w-7 h-7 rounded-full bg-forest-700 flex items-center justify-center text-cream-100"
+          >
+            <i class="fa-solid fa-leaf text-xs"></i>
+          </div>
+          <span class="font-bold text-white">RUMAH UMKM DESA KLUNGKUNG</span>
+        </div>
+        <p>&copy; 2026 Rumah UMKM Desa Klungkung. Dukung Terus Produk Lokal.</p>
+      </div>
+    </footer>
+
+    <!-- ================= SCRIPT INTERAKTIF (MENU, SLIDER PRODUK, & FAQ) ================= -->
+    <script src="src/js/main.js"></script>
+  </body>
+</html>
